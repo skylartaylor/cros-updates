@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796088687332,
+  "timestamp": 1796176537598,
   "data": {
     "asuka": {
       "android_app_support": true,
@@ -182,12 +182,12 @@
       "architecture": null
     },
     "grunt": {
-      "android_app_support": false,
-      "android_version": null,
+      "android_app_support": true,
+      "android_version": "Android 11",
       "is_chromebook_plus_device": false,
-      "kernel_version": null,
+      "kernel_version": "5.10.237",
       "eol_reached": false,
-      "hardware_id": null,
+      "hardware_id": "BARLA-NNNN",
       "architecture": null
     },
     "guado": {
