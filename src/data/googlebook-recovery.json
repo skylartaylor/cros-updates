@@ -5,17 +5,17 @@
     "file": "recovery.zip",
     "filesize": 19069493760,
     "manufacturer": "Asus",
-    "md5": "ceb2c5777c379056b924912402e91c96",
+    "md5": "8f2d50e28ef5f5dbd7c2d582042c9b5a",
     "model": "ASUS Googlebook 14",
     "name": "ASUS Googlebook 14",
-    "url": "https://dl.google.com/device/recovery/lapis-user/16833189/recovery.zip",
+    "url": "https://dl.google.com/device/recovery/lapis-user/17068098/recovery.zip",
     "zipfilesize": 1,
     "buildexploreruri": "",
-    "buildidentifier": "16833189_CL3B.260622.286.R2",
+    "buildidentifier": "17068098_CL3B.260622.301.R2",
     "target": "lapis-user",
     "branch": "arsp-26Q3-desktop-release",
-    "dateupdated": "2026-12-03",
-    "previousVersionGeneration": 1796319445758203
+    "dateupdated": "2026-12-15",
+    "previousVersionGeneration": 1796662471338825
   },
   {
     "channel": "STABLE",
