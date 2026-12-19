@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797565676589,
+  "timestamp": 1797652093028,
   "data": {
     "asuka": {
       "android_app_support": true,
@@ -142,7 +142,7 @@
       "is_chromebook_plus_device": false,
       "kernel_version": "5.15.213",
       "eol_reached": false,
-      "hardware_id": "DRALLION360-NNNN",
+      "hardware_id": "DRALLION-NNNN",
       "architecture": null
     },
     "elm": {
@@ -205,7 +205,7 @@
       "is_chromebook_plus_device": false,
       "kernel_version": "6.6.147",
       "eol_reached": false,
-      "hardware_id": "NIPPERKIN-NNNN",
+      "hardware_id": "NIPPERKIN NNNN",
       "architecture": null
     },
     "hana": {
