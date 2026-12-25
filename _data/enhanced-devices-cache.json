@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798086823162,
+  "timestamp": 1798173240253,
   "data": {
     "asuka": {
       "android_app_support": true,
@@ -187,7 +187,7 @@
       "is_chromebook_plus_device": false,
       "kernel_version": "5.10.237",
       "eol_reached": false,
-      "hardware_id": "BARLA-NNNN",
+      "hardware_id": "KASUMI360 NNNN",
       "architecture": null
     },
     "guado": {
